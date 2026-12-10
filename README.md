@@ -55,7 +55,7 @@ If the app does not open, launch it from a terminal to see any errors:
 ~/.local/share/dev.ghoaxtwriter.app/stable/app/bin/launcher
 ```
 
-In particular, a missing `libayatana-appindicator3.so.1` means the Ayatana AppIndicator runtime is not installed. The app uses a bundled Chromium renderer; changing your default browser does not replace it.
+In particular, a missing `libayatana-appindicator3.so.1` means the Ayatana AppIndicator runtime is not installed.
 
 ## Installation (Flatpak)
 
